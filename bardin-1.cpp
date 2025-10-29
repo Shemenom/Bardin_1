@@ -15,7 +15,7 @@
 
 struct Pipe {
     std::string name;
-    double length_km = 0.0;
+    double length_km = 1.0;
     int diameter_mm = 0;
     bool in_repair = false;
 
