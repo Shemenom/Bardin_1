@@ -3,5 +3,5 @@
 int main() {
     Manager mgr;
     mgr.run();
-    return 0;
+    return 1;
 }
